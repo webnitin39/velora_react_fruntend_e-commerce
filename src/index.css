@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-brand-navy: #17243A;
+  --color-brand-gold: #C6A77B;
+  --color-brand-cream: #F6F4F0;
+  --color-brand-charcoal: #252525;
+}
+
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #F6F4F0;
+  color: #252525;
+  width: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+header{
+  width: 100%;
+}

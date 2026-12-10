@@ -103,7 +103,7 @@ const categoryLabels = {
           <div className="mt-10 text-center">
             <Link
               to="/shop"
-              className="inline-block rounded-md border border-brand-navy px-8 py-3 font-semibold text-brand-navy transition hover:bg-brand-navy hover:text-white"
+              className="inline-block rounded-md border border-brand-navy px-8 py-3 font-semibold text-brand-navy transition hover:bg-brand-navy hover:!text-white"
             >
               View All Products
             </Link>

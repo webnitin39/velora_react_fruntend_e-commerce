@@ -7,7 +7,7 @@ import toast from 'react-hot-toast'
 
 const ProductCard = ({ product }) => {
   const { addToCart } = useCart()
-const navigate = useNavigate()
+  const navigate = useNavigate()
   const {
     addToWishlist,
     removeFromWishlist,
@@ -19,16 +19,16 @@ const navigate = useNavigate()
   const handleWishlist = () => {
     if (liked) {
       removeFromWishlist(product.id)
-       toast.success('Removed from wishlist')
+      toast.success('Removed from wishlist')
     } else {
       addToWishlist(product)
-       toast.success('Added to wishlist')
+      toast.success('Added to wishlist')
     }
   }
 
   const handleAddToCart = () => {
     addToCart(product)
-      toast.success('Product added to cart')
+    toast.success('Product added to cart')
     navigate('/Cart')
   }
 
@@ -45,6 +45,8 @@ const navigate = useNavigate()
           <img
             src={product.thumbnail}
             alt={product.title}
+            loading="lazy"
+            decoding="async"
             className="h-full w-full object-contain transition duration-300 group-hover:scale-105"
           />
         </Link>
@@ -53,9 +55,8 @@ const navigate = useNavigate()
         <button
           onClick={handleWishlist}
           aria-label={liked ? 'Remove from wishlist' : 'Add to wishlist'}
-          className={`absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-white shadow transition hover:scale-110 ${
-            liked ? 'text-red-500' : 'text-gray-500 '
-          }`}
+          className={`absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-white shadow transition hover:scale-110 ${liked ? 'text-red-500' : 'text-gray-500 '
+            }`}
         >
           <FaHeart />
         </button>

@@ -78,7 +78,7 @@ const ProductCard = ({ product }) => {
 
         <div className="mt-3 flex items-center justify-between">
           <span className="text-lg font-bold text-brand-navy">
-            ${product.price}
+            ₹{product.price}
           </span>
 
           <span className="text-sm text-amber-600">

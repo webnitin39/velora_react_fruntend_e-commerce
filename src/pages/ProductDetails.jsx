@@ -161,7 +161,7 @@ const ProductDetails = () => {
             {/* Price */}
             <div className="flex items-center gap-3 mt-6">
               <h2 className="text-3xl font-bold text-brand-navy">
-                ${Item.price}
+                ₹{Item.price}
               </h2>
 
               {Item.discountPercentage > 0 && (

@@ -51,7 +51,7 @@ const Cart = () => {
 
 
               <p className="mt-1 font-bold">
-                ${item.price}
+                ₹{item.price}
               </p>
 
               <div className="mt-3 flex items-center gap-3">

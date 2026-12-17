@@ -69,7 +69,7 @@ const Wishlist = () => {
               </h3>
 
               <p className="mt-2 font-bold text-brand-navy">
-                {product.price}
+               ₹{product.price}
               </p>
 
               <button

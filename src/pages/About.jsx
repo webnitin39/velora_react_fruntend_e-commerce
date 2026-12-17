@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 
 const About = () => {
   return (
-    <main className="bg-[#F6F4F0] text-[#252525]">
+    <main className="bg-brand-cream text-[#252525]">
 
       {/* Hero Section */}
       <section className="bg-[#17243A] text-white py-24 px-5 text-center">
@@ -56,7 +56,7 @@ const About = () => {
         </div>
 
         <div className="h-[350px] bg-[#E8E2D8] flex items-center justify-center">
-          <span className="text-4xl font-serif text-[#17243A]">
+          <span className="text-4xl font-serif text-brand-navy">
             VELORA
           </span>
         </div>
@@ -71,7 +71,7 @@ const About = () => {
     Our Mission
   </p>
 
-  <h2 className="text-3xl md:text-4xl font-serif text-[#17243A] mb-6">
+  <h2 className="text-3xl md:text-4xl font-serif text-brand-navy mb-6">
     Quality Meets Everyday Style
   </h2>
 
@@ -93,7 +93,7 @@ const About = () => {
       The VELORA Experience
     </p>
 
-    <h2 className="text-3xl md:text-4xl font-serif text-[#17243A]">
+    <h2 className="text-3xl md:text-4xl font-serif text-brand-navy">
       Why Choose VELORA?
     </h2>
   </div>
@@ -122,7 +122,7 @@ const About = () => {
         key={index}
         className="bg-white p-8 text-center border border-gray-100 hover:shadow-lg transition"
       >
-        <h3 className="text-xl font-serif text-[#17243A] mb-4">
+        <h3 className="text-xl font-serif text-brand-navy mb-4">
           {item.title}
         </h3>
 
@@ -157,7 +157,7 @@ const About = () => {
 
   <Link
     to="/shop"
-    className="inline-block bg-[#C6A77B] !text-[#17243A] px-10 py-3 font-medium hover:bg-white transition"
+    className="inline-block bg-[#C6A77B] !text-brand-navy px-10 py-3 font-medium hover:bg-white transition"
   >
     Shop Now
   </Link>

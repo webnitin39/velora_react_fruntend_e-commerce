@@ -49,7 +49,7 @@ const Contact = () => {
 
 
     return (
-        <main className="bg-[#F6F4F0] text-[#252525]">
+        <main className="bg-brand-cream text-[#252525]">
 
             {/* Hero Section */}
             <section className="bg-[#17243A] text-white py-20 px-5 text-center">
@@ -76,7 +76,7 @@ const Contact = () => {
                 <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
 
                     <div className="bg-white p-8 text-center shadow-sm">
-                        <h3 className="text-xl font-serif text-[#17243A] mb-3">
+                        <h3 className="text-xl font-serif text-brand-navy mb-3">
                             Email Us
                         </h3>
                         <p className="text-gray-500 text-sm">
@@ -85,7 +85,7 @@ const Contact = () => {
                     </div>
 
                     <div className="bg-white p-8 text-center shadow-sm">
-                        <h3 className="text-xl font-serif text-[#17243A] mb-3">
+                        <h3 className="text-xl font-serif text-brand-navy mb-3">
                             Call Us
                         </h3>
                         <p className="text-gray-500 text-sm">
@@ -94,7 +94,7 @@ const Contact = () => {
                     </div>
 
                     <div className="bg-white p-8 text-center shadow-sm">
-                        <h3 className="text-xl font-serif text-[#17243A] mb-3">
+                        <h3 className="text-xl font-serif text-brand-navy mb-3">
                             Working Hours
                         </h3>
                         <p className="text-gray-500 text-sm">
@@ -121,7 +121,7 @@ const Contact = () => {
                             Contact VELORA
                         </p>
 
-                        <h2 className="text-3xl md:text-4xl font-serif text-[#17243A] mb-6">
+                        <h2 className="text-3xl md:text-4xl font-serif text-brand-navy mb-6">
                             Let's Start a Conversation
                         </h2>
 
